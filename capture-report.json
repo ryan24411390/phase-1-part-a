@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-11-04T20:18:57.088Z",
+  "targetUrl": "https://www.joinfridays.com/longevity",
+  "totalAssets": 161,
+  "assetsByType": {
+    "css": 7,
+    "js": 51,
+    "images": 85,
+    "fonts": 3,
+    "videos": 0,
+    "assets": 8
+  },
+  "outputDirectory": "/Users/raiyanabdullah/Developer/Scripts/fridays-longevity-clone",
+  "success": true
+}

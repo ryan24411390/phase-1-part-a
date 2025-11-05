@@ -1,0 +1,116 @@
+{
+  "gsap": {
+    "scrollTriggers": [
+      {
+        "trigger": "<div scrollin-animation=\"\" class=\"plan_item-3 is-light-white\" style=\"opacity: 1;\"><div class=\"plan_item-header-3\"><h3 class=\"card-number-heading text-color-blue\">Step 01</h3></div><div class=\"plan_body\"><h3 class=\"plan_item-subheader-2\">Take our quiz</h3><p class=\"plan_text-2\">Answer a few simple questions to help us find which program is right for you.</p></div></div>",
+        "start": 640,
+        "end": 1689
+      },
+      {
+        "trigger": "<div scrollin-animation=\"\" class=\"plan_item-3 is-light-blue\" style=\"opacity: 1;\"><div class=\"plan_item-header-3\"><h3 class=\"card-number-heading text-color-dark-blue\">Step 02</h3></div><div class=\"plan_body\"><h3 class=\"plan_item-subheader-2\">Connect With a Provider</h3><p class=\"plan_text-2\">Connect with one of our healthcare providers to review your medical history and care goals.</p></div></div>",
+        "start": 640,
+        "end": 1689
+      },
+      {
+        "trigger": "<div scrollin-animation=\"\" class=\"plan_item-3 is-blue\" style=\"opacity: 1;\"><div class=\"plan_item-header-3\"><h3 class=\"card-number-heading text-color-bismark\">Step 03</h3></div><div class=\"plan_body\"><h3 class=\"plan_item-subheader-2\">Start Your Journey</h3><p class=\"plan_text-2\">Access personalized care, resources, and support from professionals and Evolife Wellness members on our platform.</p></div></div>",
+        "start": 640,
+        "end": 1689
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" id=\"w-node-_3f706e72-acb3-1119-b4f4-161346770ed8-46770ec0\" href=\"/blog\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Blog</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"/pricing\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">GLP-1</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" id=\"w-node-_3f706e72-acb3-1119-b4f4-161346770edc-46770ec0\" href=\"/longevity\" aria-current=\"page\" class=\"footer_nav-link w-inline-block w--current\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Longevity</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"/microdosing\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Microdosing</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" id=\"w-node-_3f706e72-acb3-1119-b4f4-161346770ee0-46770ec0\" href=\"https://joinevolife-wellness.myshopify.com/\" target=\"_blank\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Merch</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"http://evolife-wellnessmealprep.com/\" target=\"_blank\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Evolife Wellness Meals</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" id=\"w-node-be8da1ec-bf08-c1bb-003c-a32e0a5d1914-46770ec0\" href=\"/contact-us\" class=\"footer_nav-link w-inline-block\" style=\"opacity: 1;\"><div class=\"footer_nav-label\">Contact Us</div></a>",
+        "start": 5147,
+        "end": 5901
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"https://www.facebook.com/joinevolife-wellness\" target=\"_blank\" class=\"footer_ssnn-link w-inline-block\" style=\"opacity: 1;\"><div class=\"icon-embed-xsmall w-embed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 25\" fill=\"none\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\" role=\"img\">\n<path d=\"M22 12.8931C22 7.33654 17.5229 2.83203 12 2.83203C6.47715 2.83203 2 7.33654 2 12.8931C2 17.9148 5.65684 22.0772 10.4375 22.832V15.8014H7.89844V12.8931H10.4375V10.6766C10.4375 8.15499 11.9305 6.76215 14.2146 6.76215C15.3088 6.76215 16.4531 6.95866 16.4531 6.95866V9.43464H15.1922C13.95 9.43464 13.5625 10.2103 13.5625 11.0059V12.8931H16.3359L15.8926 15.8014H13.5625V22.832C18.3432 22.0772 22 17.915 22 12.8931Z\" fill=\"currentColor\"></path>\n</svg></div></a>",
+        "start": 5320,
+        "end": 6042
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"https://www.tiktok.com/@joinevolife-wellness\" target=\"_blank\" class=\"footer_ssnn-link w-inline-block\" style=\"opacity: 1;\"><div class=\"icon-embed-xsmall w-embed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 25\" fill=\"none\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\" role=\"img\">\n<path d=\"M19.0943 3.30566H4.61811C3.37089 3.30566 2.3562 4.32035 2.3562 5.56757V20.0438C2.3562 21.291 3.37089 22.3057 4.61811 22.3057H19.0943C20.3415 22.3057 21.3562 21.291 21.3562 20.0438V5.56757C21.3562 4.32035 20.3415 3.30566 19.0943 3.30566ZM17.2875 11.5946C17.1848 11.6041 17.0807 11.6105 16.9753 11.6105C15.7887 11.6105 14.746 11.0002 14.1394 10.0778C14.1394 12.4976 14.1394 15.2508 14.1394 15.2969C14.1394 17.4272 12.4122 19.1544 10.2819 19.1544C8.15165 19.1544 6.42446 17.4272 6.42446 15.2969C6.42446 13.1667 8.15165 11.4395 10.2819 11.4395C10.3624 11.4395 10.4412 11.4467 10.5203 11.4517V13.3526C10.4412 13.3431 10.3633 13.3286 10.2819 13.3286C9.19439 13.3286 8.31315 14.2099 8.31315 15.2974C8.31315 16.3849 9.19439 17.2661 10.2819 17.2661C11.3694 17.2661 12.3298 16.4093 12.3298 15.3218C12.3298 15.2788 12.3488 6.45785 12.3488 6.45785H14.1656C14.3366 8.08236 15.6481 9.3644 17.2875 9.48202V11.5946Z\" fill=\"currentColor\"></path>\n</svg></div></a>",
+        "start": 5320,
+        "end": 6042
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"https://www.instagram.com/joinevolife-wellness\" target=\"_blank\" class=\"footer_ssnn-link w-inline-block\" style=\"opacity: 1;\"><div class=\"icon-embed-xsmall w-embed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 25\" fill=\"none\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\" role=\"img\">\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16 3.83203H8C5.23858 3.83203 3 6.07061 3 8.83203V16.832C3 19.5934 5.23858 21.832 8 21.832H16C18.7614 21.832 21 19.5934 21 16.832V8.83203C21 6.07061 18.7614 3.83203 16 3.83203ZM19.25 16.832C19.2445 18.6246 17.7926 20.0765 16 20.082H8C6.20735 20.0765 4.75549 18.6246 4.75 16.832V8.83203C4.75549 7.03938 6.20735 5.58752 8 5.58203H16C17.7926 5.58752 19.2445 7.03938 19.25 8.83203V16.832ZM16.75 9.08203C17.3023 9.08203 17.75 8.63431 17.75 8.08203C17.75 7.52975 17.3023 7.08203 16.75 7.08203C16.1977 7.08203 15.75 7.52975 15.75 8.08203C15.75 8.63431 16.1977 9.08203 16.75 9.08203ZM12 8.33203C9.51472 8.33203 7.5 10.3468 7.5 12.832C7.5 15.3173 9.51472 17.332 12 17.332C14.4853 17.332 16.5 15.3173 16.5 12.832C16.5027 11.6377 16.0294 10.4916 15.1849 9.64711C14.3404 8.80262 13.1943 8.32937 12 8.33203ZM9.25 12.832C9.25 14.3508 10.4812 15.582 12 15.582C13.5188 15.582 14.75 14.3508 14.75 12.832C14.75 11.3132 13.5188 10.082 12 10.082C10.4812 10.082 9.25 11.3132 9.25 12.832Z\" fill=\"currentColor\"></path>\n</svg></div></a>",
+        "start": 5320,
+        "end": 6042
+      },
+      {
+        "trigger": "<a scrollin-animation=\"\" href=\"http://linkedin.com/company/joinevolife-wellness\" target=\"_blank\" class=\"footer_ssnn-link w-inline-block\" style=\"opacity: 1;\"><div class=\"icon-embed-xsmall w-embed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 25\" fill=\"none\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\" role=\"img\">\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M4.5 3.83203C3.67157 3.83203 3 4.5036 3 5.33203V20.332C3 21.1604 3.67157 21.832 4.5 21.832H19.5C20.3284 21.832 21 21.1604 21 20.332V5.33203C21 4.5036 20.3284 3.83203 19.5 3.83203H4.5ZM8.52076 7.83475C8.52639 8.791 7.81061 9.38022 6.96123 9.376C6.16107 9.37178 5.46357 8.73475 5.46779 7.83616C5.47201 6.991 6.13998 6.31178 7.00764 6.33147C7.88795 6.35116 8.52639 6.99663 8.52076 7.83475ZM12.2797 10.5938H9.75971H9.7583V19.1536H12.4217V18.9539C12.4217 18.574 12.4214 18.194 12.4211 17.8139C12.4203 16.8001 12.4194 15.7852 12.4246 14.7717C12.426 14.5256 12.4372 14.2697 12.5005 14.0348C12.7381 13.1573 13.5271 12.5906 14.4074 12.7299C14.9727 12.8184 15.3467 13.1461 15.5042 13.6791C15.6013 14.0123 15.6449 14.3709 15.6491 14.7183C15.6605 15.7659 15.6589 16.8135 15.6573 17.8612C15.6567 18.231 15.6561 18.601 15.6561 18.9708V19.1522H18.328V18.9469C18.328 18.4949 18.3278 18.043 18.3275 17.5911C18.327 16.4616 18.3264 15.3321 18.3294 14.2022C18.3308 13.6917 18.276 13.1883 18.1508 12.6947C17.9638 11.9606 17.5771 11.3531 16.9485 10.9144C16.5027 10.6022 16.0133 10.4011 15.4663 10.3786C15.404 10.376 15.3412 10.3727 15.2781 10.3692C14.9984 10.3541 14.7141 10.3388 14.4467 10.3927C13.6817 10.546 13.0096 10.8961 12.5019 11.5134C12.4429 11.5842 12.3852 11.6561 12.2991 11.7634L12.2797 11.7877V10.5938ZM5.68164 19.1564H8.33242V10.5994H5.68164V19.1564Z\" fill=\"currentColor\"></path>\n</svg></div></a>",
+        "start": 5320,
+        "end": 6042
+      }
+    ],
+    "timeline": []
+  },
+  "css": [
+    {
+      "name": "spin",
+      "cssText": "@keyframes spin { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+    },
+    {
+      "name": "slide-in-from-right",
+      "cssText": "@keyframes slide-in-from-right { \n  0% { right: -620px; }\n  100% { right: 0px; }\n}"
+    },
+    {
+      "name": "slide-in-from-top",
+      "cssText": "@keyframes slide-in-from-top { \n  0% { top: -406.359px; }\n  100% { top: 0px; }\n}"
+    },
+    {
+      "name": "slide-in-from-left",
+      "cssText": "@keyframes slide-in-from-left { \n  0% { left: -620px; }\n  100% { left: 0px; }\n}"
+    },
+    {
+      "name": "slide-in-from-bottom",
+      "cssText": "@keyframes slide-in-from-bottom { \n  0% { bottom: -406.359px; }\n  100% { bottom: 0px; }\n}"
+    },
+    {
+      "name": "rotate",
+      "cssText": "@keyframes rotate { \n  0% { transform: rotate(0deg); }\n  100% { transform: rotate(360deg); }\n}"
+    },
+    {
+      "name": "fadeIn",
+      "cssText": "@keyframes fadeIn { \n  0% { opacity: 0.01; }\n  100% { opacity: 1; }\n}"
+    },
+    {
+      "name": "floating",
+      "cssText": "@keyframes floating { \n  0% { transform: translateY(0px); }\n  50% { transform: translateY(-10px); }\n  100% { transform: translateY(0px); }\n}"
+    },
+    {
+      "name": "launcherEnter",
+      "cssText": "@keyframes launcherEnter { \n  0% { transform: scale(0.8); opacity: 0; }\n  100% { transform: scale(1); opacity: 1; }\n}"
+    }
+  ],
+  "other": []
+}

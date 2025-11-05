@@ -1,0 +1,338 @@
+{
+  "timestamp": "2025-11-04T20:20:57.247Z",
+  "replicaDirectory": "/Users/raiyanabdullah/Developer/Scripts/fridays-longevity-clone",
+  "verification": {
+    "success": false,
+    "totalErrors": 10,
+    "totalWarnings": 48
+  },
+  "statistics": {
+    "totalFiles": 162,
+    "htmlFiles": 1,
+    "cssFiles": 6,
+    "jsFiles": 42,
+    "imageFiles": 81,
+    "fontFiles": 3,
+    "otherFiles": 29,
+    "brokenLinks": 10,
+    "workingLinks": 132
+  },
+  "errors": [
+    {
+      "type": "missing_asset",
+      "file": "index.html",
+      "asset": "css/phosphor.css",
+      "assetType": "CSS",
+      "message": "CSS not found: css/phosphor.css"
+    },
+    {
+      "type": "missing_asset",
+      "file": "index.html",
+      "asset": "css/phosphor.css",
+      "assetType": "CSS",
+      "message": "CSS not found: css/phosphor.css"
+    },
+    {
+      "type": "missing_asset",
+      "file": "index.html",
+      "asset": "css/phosphor.css",
+      "assetType": "CSS",
+      "message": "CSS not found: css/phosphor.css"
+    },
+    {
+      "type": "missing_asset",
+      "file": "index.html",
+      "asset": "css/phosphor.css",
+      "assetType": "CSS",
+      "message": "CSS not found: css/phosphor.css"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/66c8a0fb54f84ec4a0964491_Card02%20(1",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/66c8a0fb54f84ec4a0964491_Card02%20(1"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/681e4575eedfdfc3c5afc794_Fridays%20MicroDosing%20Hero%20Render%20Apr%202025%20(1",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/681e4575eedfdfc3c5afc794_Fridays%20MicroDosing%20Hero%20Render%20Apr%202025%20(1"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/6887c044f6560d736d6e4225_2025-03_Fridays_Floating-Vial_GLP-GIP_1%20(1",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/6887c044f6560d736d6e4225_2025-03_Fridays_Floating-Vial_GLP-GIP_1%20(1"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/6887c044f6560d736d6e4225_2025-03_Fridays_Floating-Vial_GLP-GIP_1%20(1",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/6887c044f6560d736d6e4225_2025-03_Fridays_Floating-Vial_GLP-GIP_1%20(1"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/687936e22d3704a14a328d84_Group%202%20(2",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/687936e22d3704a14a328d84_Group%202%20(2"
+    },
+    {
+      "type": "missing_asset",
+      "file": "css/fridays-2024-da06be12dacaba199501f0724d.shared.a6a654dae.css",
+      "asset": "../assets/687936e22d3704a14a328d84_Group%202%20(2",
+      "assetType": "CSS Asset",
+      "message": "CSS Asset not found: ../assets/687936e22d3704a14a328d84_Group%202%20(2"
+    }
+  ],
+  "warnings": [
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://www.gstatic.com/recaptcha/releases/cLm1zuaUXPLFw7nzKiQTH1dX/recaptcha__en.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://scripts.clarity.ms/0.8.38-beta/clarity.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://s.pinimg.com/ct/lib/main.817db39b.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://db.revoffers.com/js/KA-N1WZ278TP4.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://d34r8q7sht0t9k.cloudfront.net/tag.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://pixel.byspotify.com/ping.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://glpwinner.com/js/glp.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://sc-static.net/scevent.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://s.pinimg.com/ct/core.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://www.redditstatic.com/ads/pixel.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://d2hrivdxn8ekm8.cloudfront.net/tag-manager/53184a70-8754-4d12-9d68-1d5372e3f90b-additional-latest.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/686c1809b3200602cbbc551f_fridays-longevity-meta-img.png"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/686c1809b3200602cbbc551f_fridays-longevity-meta-img.png"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://d2hrivdxn8ekm8.cloudfront.net/tag-manager/53184a70-8754-4d12-9d68-1d5372e3f90b-latest.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/66d12e4a8db6cf089a5346b1_favicon-32x32.png"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/66c8a0fb54f84ec4a09643e2_webclip.png"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.monto.io/blocks-latest/monto/monto.esm.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://www.monto.io/monto-global.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://r.wdfl.co/rw.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://static.elfsight.com/platform/platform.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://bundle.trysavvy.com/bundle.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://d2hrivdxn8ekm8.cloudfront.net/tracker-latest.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.jsdelivr.net/npm/@finsweet/attributes-a11y@1/a11y.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://bundle-dev.trysavvy.com/bundle.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://bundle-staging.trysavvy.com/bundle.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://bundle-side-staging.trysavvy.com/bundle.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://bundle.trysavvy.com/bundle.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://pixel.byspotify.com/ping.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://s.pinimg.com/ct/core.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://d34r8q7sht0t9k.cloudfront.net/tag.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://db.revoffers.com/js/KA-N1WZ278TP4.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.jsdelivr.net/npm/@finsweet/attributes-modal@1/modal.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cookieguard.addwebprojects.com/cookieJs-glass.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7%2F68259d2d72419a1d76296be1%2F68b1b9148cba5066fa6a7bd9%2Fboilerplate_script_1756477715772-1.0.0.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://static.legitscript.com/seals/18528873.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/js/fridays-2024-da06be12dacaba199501f0724d.schunk.0c13dd10975c394b.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/js/fridays-2024-da06be12dacaba199501f0724d.schunk.df57f6720012276b.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/js/fridays-2024-da06be12dacaba199501f0724d.5169b88a.0d4e7ae35bd47bbb.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://www.tbbthl8trk.com/scripts/main.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdata.mpio.io/js/E3D8FD13820E0D.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.prod.website-files.com/66c8a0fb54f84ec4a09643c7/66c8a0fb54f84ec4a096448b_new-fridays-logo.png"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cdn.jsdelivr.net/npm/@splidejs/splide@3.2.2/dist/js/splide.min.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://cookie-consent-cdn-prod.pages.dev/3.0.18/cookie-consent.js"
+    },
+    {
+      "type": "external_url",
+      "file": "index.html",
+      "message": "External URL found that should be local: https://js.adsrvr.org/up_loader.1.1.0.js"
+    }
+  ],
+  "recommendations": [
+    "Fix broken asset links to ensure proper offline functionality",
+    "Consider downloading remaining external resources for complete offline functionality"
+  ]
+}
